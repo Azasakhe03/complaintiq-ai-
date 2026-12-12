@@ -1,0 +1,13 @@
+complaint_id,date_received,industry,product,issue,complaint_text,severity,status,date_resolved,channel
+C001,2026-01-05,Retail,Online Orders,Delayed Delivery,My order was supposed to arrive last week and nobody has updated me.,Medium,Resolved,2026-01-09,Email
+C002,2026-01-06,Telecommunications,Mobile Data,Network Problems,My internet connection keeps dropping and I cannot work properly.,High,Open,,Phone
+C003,2026-01-07,Banking,Account Services,Unauthorised Charges,I noticed a charge on my account that I do not recognise.,High,Open,,Email
+C004,2026-01-08,Hospitality,Hotel Booking,Poor Customer Service,The receptionist was rude and refused to help when I raised an issue.,Medium,Resolved,2026-01-08,In Person
+C005,2026-01-09,Retail,Online Orders,Delayed Delivery,This is the second time my package has arrived late. Very disappointing.,Medium,Resolved,2026-01-13,Website
+C006,2026-01-10,Telecommunications,Mobile Data,Network Problems,I have reported slow internet several times but nothing has changed.,High,Open,,Phone
+C007,2026-01-11,Banking,Account Services,Unauthorised Charges,Please investigate a transaction I did not approve.,High,Resolved,2026-01-15,Email
+C008,2026-01-12,Hospitality,Hotel Booking,Room Cleanliness,The room was not properly cleaned before I checked in.,Medium,Resolved,2026-01-13,Website
+C009,2026-01-13,Retail,Returns and Refunds,Refund Delays,I returned an item but I am still waiting for my refund.,Medium,Open,,Email
+C010,2026-01-14,Telecommunications,Mobile Data,Billing Problems,My monthly bill is higher than the price I agreed to pay.,High,Resolved,2026-01-18,Phone
+C011,2026-01-15,Banking,Loans,Slow Processing,My loan application has been pending for weeks without feedback.,Low,Open,,Website
+C012,2026-01-16,Hospitality,Hotel Booking,Poor Customer Service,Staff ignored my complaint and did not provide a solution.,High,Open,,In Person
